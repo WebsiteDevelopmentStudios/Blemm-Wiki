@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Documentation for EZ Gaps, a Paper plugin that changes the golden apple crafting recipe."><title>EZ Gaps | Blemm-Wiki</title>  <style>
+    :root{color-scheme:dark;--bg:#101114;--panel:#181a20;--panel2:#20232b;--text:#f1f2f5;--muted:#a7adba;--line:#303541;--accent:#d8b45a;--link:#e6c875;--code:#0c0d10}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+    .top{border-bottom:1px solid var(--line);background:#14161b}
+    .top-inner{max-width:1120px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{font-weight:750;letter-spacing:.2px}.brand span{color:var(--accent)}
+    .top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem}
+    .wrap{max-width:1120px;margin:0 auto;padding:42px 24px 80px;display:grid;grid-template-columns:245px minmax(0,1fr);gap:34px}
+    aside{align-self:start;position:sticky;top:24px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+    aside strong{display:block;margin-bottom:10px}
+    aside a{display:block;padding:6px 0;color:var(--muted);font-size:.94rem}
+    main{min-width:0}
+    .hero{padding:34px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#22252d,#17191f)}
+    .eyebrow{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:1.8px;font-weight:700}
+    h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:10px 0 14px}
+    h2{font-size:1.55rem;margin:42px 0 12px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+    h3{font-size:1.08rem;margin:22px 0 8px}
+    p,li{color:#d2d5dc} .muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+    .card h3{margin-top:0;color:var(--accent)}
+    code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+    code{background:var(--code);border:1px solid var(--line);border-radius:5px;padding:2px 6px;color:#f0d58e}
+    pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;color:#f0d58e}
+    .note{border-left:3px solid var(--accent);padding:12px 16px;background:var(--panel);border-radius:0 8px 8px 0;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted)}
+    @media(max-width:760px){.wrap{grid-template-columns:1fr;padding-top:24px}aside{position:static}.cards{grid-template-columns:1fr}.top-inner{align-items:flex-start;flex-direction:column}}
+  </style></head><body><header class="top"><div class="top-inner"><div class="brand"><a href="index.html" style="color:inherit">Blemm<span>-Wiki</span></a></div><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="ez-gaps.html">EZ Gaps</a><a href="teams.html">Teams</a><a href="blemmessentials-java.html">Java</a><a href="blemmessentials-bedrock.html">Bedrock</a><a href="https://github.com/WebsiteDevelopmentStudios/Blemm-Wiki">GitHub</a></nav></div></header><div class="wrap"><aside><strong>On this page</strong><a href="#overview">Overview</a><a href="#install">Installation</a><a href="#recipe">Recipe behavior</a><a href="#compatibility">Compatibility</a><a href="#versions">Version notes</a><a href="index.html">← Wiki home</a></aside><main><section class="hero" id="overview"><div class="eyebrow">Paper plugin</div><h1>EZ Gaps</h1><p class="muted">A lightweight recipe change for servers that want golden apples to be cheaper to craft.</p><p>The uploaded artifact identifies itself internally as <code>Cheaper-Gaps</code>. Its plugin description says it replaces the normal golden apple recipe with a cheaper recipe using four gold ingots. The purpose is to make golden apples easier to obtain while keeping the recipe tied to gold.</p></section>
+<h2 id="install">Installation</h2><ol><li>Download the EZ Gaps JAR for the release you intend to use.</li><li>Stop the Paper server.</li><li>Place the JAR in the server's <code>plugins</code> folder.</li><li>Start the server and check the console for a successful plugin load.</li><li>Test the recipe in a safe world before using it on a live server.</li></ol>
+<h2 id="recipe">Recipe behavior</h2><p>The plugin metadata describes a cheaper golden apple recipe using four gold ingots. The uploaded artifact does not provide a confirmed full crafting-grid layout in its metadata, so this page does not guess the positions of the ingredients.</p><h2 id="compatibility">Compatibility and commands</h2><p>The uploaded <code>plugin.yml</code> declares Paper's plugin format and API version <code>26.4</code>. No commands, permissions, configuration options, or dependencies are declared in the available plugin metadata.</p><p class="note">There is no documented command list for this release. The plugin's documented behavior is recipe replacement, not an in-game command system.</p>
+<h2 id="versions">Version notes</h2><p>The uploaded file is named <code>Cheaper-Gaps-3.2.5.jar</code>, while its internal plugin metadata and Maven metadata report version <code>2.1.1</code>. Confirm the intended release number with the maintainer before publishing or distributing it as a specific version.</p></main></div><footer>Blemm-Wiki · Documentation for projects by Blemm</footer></body></html>
