@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Platform and command documentation for BlemmEssentials Java server builds."><title>BlemmEssentials Java | Blemm-Wiki</title>  <style>
+    :root{color-scheme:dark;--bg:#101114;--panel:#181a20;--panel2:#20232b;--text:#f1f2f5;--muted:#a7adba;--line:#303541;--accent:#d8b45a;--link:#e6c875;--code:#0c0d10}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+    .top{border-bottom:1px solid var(--line);background:#14161b}
+    .top-inner{max-width:1120px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{font-weight:750;letter-spacing:.2px}.brand span{color:var(--accent)}
+    .top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem}
+    .wrap{max-width:1120px;margin:0 auto;padding:42px 24px 80px;display:grid;grid-template-columns:245px minmax(0,1fr);gap:34px}
+    aside{align-self:start;position:sticky;top:24px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+    aside strong{display:block;margin-bottom:10px}
+    aside a{display:block;padding:6px 0;color:var(--muted);font-size:.94rem}
+    main{min-width:0}
+    .hero{padding:34px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#22252d,#17191f)}
+    .eyebrow{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:1.8px;font-weight:700}
+    h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:10px 0 14px}
+    h2{font-size:1.55rem;margin:42px 0 12px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+    h3{font-size:1.08rem;margin:22px 0 8px}
+    p,li{color:#d2d5dc} .muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+    .card h3{margin-top:0;color:var(--accent)}
+    code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+    code{background:var(--code);border:1px solid var(--line);border-radius:5px;padding:2px 6px;color:#f0d58e}
+    pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;color:#f0d58e}
+    .note{border-left:3px solid var(--accent);padding:12px 16px;background:var(--panel);border-radius:0 8px 8px 0;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted)}
+    @media(max-width:760px){.wrap{grid-template-columns:1fr;padding-top:24px}aside{position:static}.cards{grid-template-columns:1fr}.top-inner{align-items:flex-start;flex-direction:column}}
+  </style></head><body><header class="top"><div class="top-inner"><div class="brand"><a href="index.html" style="color:inherit">Blemm<span>-Wiki</span></a></div><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="ez-gaps.html">EZ Gaps</a><a href="teams.html">Teams</a><a href="blemmessentials-java.html">Java</a><a href="blemmessentials-bedrock.html">Bedrock</a><a href="https://github.com/WebsiteDevelopmentStudios/Blemm-Wiki">GitHub</a></nav></div></header><div class="wrap"><aside><strong>On this page</strong><a href="#overview">Overview</a><a href="#platforms">Platforms</a><a href="#install">Installation</a><a href="#commands">Paper commands</a><a href="#permissions">Permissions</a><a href="#integrations">Integrations</a><a href="#notes">Notes</a><a href="index.html">← Wiki home</a></aside><main><section class="hero" id="overview"><div class="eyebrow">Java server software · v1.3.0</div><h1>BlemmEssentials Java</h1><p class="muted">A multi-platform server essentials suite for Minecraft Java Edition.</p><p>BlemmEssentials Java provides server-side utilities for common multiplayer tasks. The Paper plugin description lists economy, player teleport requests, random teleport, homes, warps, ranks, shop, auctions, Discord integration, and Bedrock player support. The uploaded bundle includes server builds for Paper, Fabric, Forge, and NeoForge.</p></section>
+<h2 id="platforms">Supported platforms</h2><ul><li><strong>Paper:</strong> plugin version 1.3.0, API version 26.4.</li><li><strong>Fabric:</strong> server environment, Java 25 or newer, Minecraft ~26.4, Fabric Loader 0.20.1 or newer, and Fabric API required. MiniPlaceholders 3.2.0 or newer is suggested.</li><li><strong>Forge:</strong> Forge 67 or newer, Minecraft 26.4 or newer, server side.</li><li><strong>NeoForge:</strong> NeoForge 26.4 or newer, Minecraft 26.4 or newer, server side.</li></ul>
+<h2 id="install">Installation</h2><p>Choose the build that matches your server software. Do not install the Paper JAR on Fabric, Forge, or NeoForge.</p><ol><li>Back up your server and stop it.</li><li>Download the matching server build from the release bundle.</li><li>For Paper, place the plugin JAR in <code>plugins</code>. For Fabric, Forge, or NeoForge, follow that loader's server mod installation process and install required dependencies.</li><li>Start the server and review logs for missing dependencies or loading errors.</li><li>Test commands and permissions before opening the server to players.</li></ol>
+<h2 id="commands">Paper command list</h2><p>The following commands are declared by the uploaded Paper plugin metadata.</p><pre><code>/money [player]
+/bal [player]
+/balance [player]
+/pay &lt;player&gt; &lt;amount&gt;
+/tpa &lt;player&gt;
+/tpahere &lt;player&gt;
+/tpaccept [player]
+/tpdeny [player]
+/rtp
+/sethome [name]
+/home [name]
+/delhome &lt;name&gt;
+/setwarp &lt;name&gt;
+/warp [list|name]
+/delwarp &lt;name&gt;
+/help-
+/admin help
+/friend &lt;add|remove|list&gt; [player]
+/homefriends [on|off|toggle]
+/homevisit &lt;friend&gt; [home]
+/ah [sell &lt;price&gt; [amount]|buy &lt;id&gt;|cancel &lt;id&gt;|claim]
+/shop
+/sell [all]
+/rank [list|info [player]|set &lt;player&gt; &lt;rank&gt;</code></pre>
+<h2 id="permissions">Permissions</h2><ul><li><code>blemmessentials.rtp</code> - default: true.</li><li><code>blemmessentials.bypass.worlds</code> - default: op.</li></ul>
+<h2 id="integrations">Optional integrations</h2><p>The Paper plugin lists these soft dependencies: Multiverse-Core, DiscordSRV, Geyser-Spigot, floodgate, and PlaceholderAPI. Soft dependencies are optional integrations; install the related plugin only if your server uses that feature.</p>
+<h2 id="notes">Platform notes</h2><p>The uploaded bundle contains server versions only, not client-side builds. The command list above comes from the Paper plugin metadata. Commands and behavior on Fabric, Forge, and NeoForge may differ from the Paper version.</p><p class="note">The Fabric metadata marks its license as All-Rights-Reserved. Check the license and attribution terms for the exact platform build before reusing its code.</p></main></div><footer>Blemm-Wiki · Documentation for projects by Blemm</footer></body></html>
