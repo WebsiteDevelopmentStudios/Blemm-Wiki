@@ -1,11 +1,5 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Blemm-Wiki: documentation for Blemm's Minecraft plugins, mods, and add-ons.">
-  <title>Blemm-Wiki</title>
-  <style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Blemm-Wiki is the central documentation hub for Blemm's Minecraft projects, with descriptions, setup guides, and command lists."><title>Blemm-Wiki</title>  <style>
     :root{color-scheme:dark;--bg:#101114;--panel:#181a20;--panel2:#20232b;--text:#f1f2f5;--muted:#a7adba;--line:#303541;--accent:#d8b45a;--link:#e6c875;--code:#0c0d10}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
@@ -35,198 +29,18 @@
     .note{border-left:3px solid var(--accent);padding:12px 16px;background:var(--panel);border-radius:0 8px 8px 0;color:var(--muted)}
     footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted)}
     @media(max-width:760px){.wrap{grid-template-columns:1fr;padding-top:24px}aside{position:static}.cards{grid-template-columns:1fr}.top-inner{align-items:flex-start;flex-direction:column}}
-  </style>
-</head>
-<body>
-  <header class="top">
-    <div class="top-inner">
-      <div class="brand">Blemm<span>-Wiki</span></div>
-      <nav aria-label="Main navigation">
-        <a href="#projects">Projects</a><a href="#ez-gaps">EZ Gaps</a><a href="#teams">Teams</a><a href="#java">Java</a><a href="#bedrock">Bedrock</a>
-        <a href="https://github.com/WebsiteDevelopmentStudios/Blemm-Wiki">GitHub</a>
-      </nav>
-    </div>
-  </header>
-  <div class="wrap">
-    <aside>
-      <strong>Wiki contents</strong>
-      <a href="#projects">Project directory</a>
-      <a href="#ez-gaps">EZ Gaps</a>
-      <a href="#ez-install">EZ Gaps installation</a>
-      <a href="#teams">Teams plugin</a>
-      <a href="#teams-commands">Teams commands</a>
-      <a href="#java">BlemmEssentials Java</a>
-      <a href="#java-platforms">Java platforms</a>
-      <a href="#java-commands">Java commands</a>
-      <a href="#bedrock">BlemmEssentials Bedrock</a>
-      <a href="#bedrock-setup">Bedrock setup</a>
-      <a href="#bedrock-commands">Bedrock commands</a>
-      <a href="#troubleshooting">Troubleshooting</a>
-      <a href="#credit">Usage and credit</a>
-    </aside>
-    <main>
-      <section class="hero" id="projects">
-        <div class="eyebrow">Project documentation</div>
-        <h1>Blemm-Wiki</h1>
-        <p class="muted">One home for documentation covering Blemm's Minecraft plugins, mods, and add-ons.</p>
-        <p>Browse installation notes, supported platforms, commands, permissions, and troubleshooting information for each project. Documentation is based on the project files and release metadata available for the documented build.</p>
-      </section>
-
-      <h2>Projects</h2>
-      <div class="cards">
-        <section class="card"><h3><a href="#ez-gaps">EZ Gaps</a></h3><p>Paper plugin that replaces the golden apple recipe with a cheaper four-gold-ingot recipe.</p><p class="muted">Uploaded artifact: Cheaper-Gaps-3.2.5.jar · Internal metadata: 2.1.1</p></section>
-        <section class="card"><h3><a href="#teams">Teams</a></h3><p>Paper team system with team creation, invites, membership, settings, chat, and administration.</p><p class="muted">Uploaded artifact: TeamPlugin-6.9.2.jar · Internal metadata: 5.5.10</p></section>
-        <section class="card"><h3><a href="#java">BlemmEssentials Java</a></h3><p>Server-side essentials for Paper, Fabric, Forge, and NeoForge.</p><p class="muted">Documented release: 1.3.0</p></section>
-        <section class="card"><h3><a href="#bedrock">BlemmEssentials Bedrock</a></h3><p>Configurable server utility add-on with setup profiles, navigation, economy, social, and admin tools.</p><p class="muted">Uploaded package filename: 1.1.1 · Manifest version: 1.1.0</p></section>
-      </div>
-
-      <h2 id="ez-gaps">EZ Gaps</h2>
-      <p>The uploaded EZ Gaps artifact identifies itself internally as <code>Cheaper-Gaps</code>. Its plugin description says it replaces the golden apple recipe with a cheaper recipe using four gold ingots.</p>
-      <div class="cards">
-        <section class="card"><h3>Platform</h3><p>Paper plugin. The uploaded plugin metadata declares API version <code>26.4</code>.</p></section>
-        <section class="card"><h3>Version note</h3><p>The file is named <code>Cheaper-Gaps-3.2.5.jar</code>, while its internal plugin metadata and Maven metadata report <code>2.1.1</code>. Check the intended release version before distributing it.</p></section>
-      </div>
-      <h3 id="ez-install">Installation</h3>
-      <ol><li>Download the intended EZ Gaps JAR release.</li><li>Place the JAR in the server's <code>plugins</code> folder.</li><li>Restart the Paper server.</li><li>Check the server startup log for plugin loading errors.</li></ol>
-      <p class="note">The uploaded JAR metadata does not document configurable settings, commands, permissions, or a complete recipe ingredient layout beyond the four-gold-ingot description. This wiki does not invent those details.</p>
-
-      <h2 id="teams">Teams plugin</h2>
-      <p>TeamPlugin is described in its plugin metadata as a full-featured team system for Paper. The declared main class is <code>com.teamplugin.TeamPlugin</code>, with API version <code>26.4</code>. It loads at startup and lists DiscordSRV and PlaceholderAPI as soft dependencies.</p>
-      <div class="cards">
-        <section class="card"><h3>Commands</h3><p>Root command: <code>/team</code>, with alias <code>/t</code>.</p></section>
-        <section class="card"><h3>Permissions</h3><p><code>teamplugin.player</code> defaults to true. <code>teamplugin.admin</code> defaults to op.</p></section>
-      </div>
-      <h3 id="teams-commands">Command usage</h3>
-      <pre><code>/team &lt;create|invite|leave|kick|info|settings|chat|color|msg|members|admin&gt;</code></pre>
-      <h3>Configuration</h3>
-      <ul><li>Team names have a configured minimum length of 3 and maximum length of 16.</li><li>Invite timeout is configured to 60 seconds.</li><li>Configuration includes separate global-chat and team-chat message formats.</li><li>Message templates are provided for team creation, invitations, joins, leaves, kicks, password actions, disbanding, and admin actions.</li></ul>
-      <p class="note">Security: the uploaded config contains a default admin password of <code>admin123</code>. Change it before using the plugin on a public or production server.</p>
-      <p class="note">Version discrepancy: the uploaded filename says <code>6.9.2</code>, but plugin.yml and Maven metadata report <code>5.5.10</code>. The JAR contains compiled classes rather than source code, so undocumented command behavior is not described here.</p>
-
-      <h2 id="java">BlemmEssentials Java</h2>
-      <p>BlemmEssentials Java 1.3.0 is a server-side essentials project. The Paper plugin description lists economy, teleports, homes, warps, ranks, shop, auctions, Discord, and Bedrock support.</p>
-      <h3 id="java-platforms">Supported server platforms</h3>
-      <ul>
-        <li><strong>Paper:</strong> plugin version 1.3.0, API version 26.4.</li>
-        <li><strong>Fabric:</strong> version 1.3.0, server environment, Java 25 or newer, Minecraft 26.4, Fabric Loader 0.20.1 or newer, and Fabric API required. MiniPlaceholders 3.2.0 or newer is suggested.</li>
-        <li><strong>Forge:</strong> version 1.3.0, Forge 67 or newer, Minecraft 26.4 or newer, server side.</li>
-        <li><strong>NeoForge:</strong> version 1.3.0, NeoForge 26.4 or newer, Minecraft 26.4 or newer, server side.</li>
-      </ul>
-      <h3 id="java-commands">Paper commands</h3>
-      <pre><code>/money [player]                 aliases: /bal, /balance
-/pay &lt;player&gt; &lt;amount&gt;
-/tpa &lt;player&gt;
-/tpahere &lt;player&gt;
-/tpaccept [player]
-/tpdeny [player]
-/rtp
-/sethome [name]
-/home [name]
-/delhome &lt;name&gt;
-/setwarp &lt;name&gt;
-/warp [list|name]
-/delwarp &lt;name&gt;
-/help-
-/admin help
-/friend &lt;add|remove|list&gt; [player]
-/homefriends [on|off|toggle]
-/homevisit &lt;friend&gt; [home]
-/ah [sell &lt;price&gt; [amount]|buy &lt;id&gt;|cancel &lt;id&gt;|claim]
-/shop
-/sell [all]
-/rank [list|info [player]|set &lt;player&gt; &lt;rank&gt;</code></pre>
-      <h3>Paper permissions and integrations</h3>
-      <ul><li><code>blemmessentials.rtp</code> defaults to true.</li><li><code>blemmessentials.bypass.worlds</code> defaults to op.</li><li>Soft dependencies: Multiverse-Core, DiscordSRV, Geyser-Spigot, floodgate, and PlaceholderAPI.</li></ul>
-      <p class="note">The uploaded Java bundle contains server builds for Fabric, Paper, Forge, and NeoForge. It does not include client-side builds. The command list above is taken from the Paper plugin metadata; command availability on other platforms may differ.</p>
-
-      <h2 id="bedrock">BlemmEssentials Bedrock</h2>
-      <p>BlemmEssentials Bedrock is a configurable server utility add-on for Minecraft Bedrock Edition. The uploaded package includes a Behavior Pack and Resource Pack. Its manifest targets Bedrock <code>1.26.70</code> and declares stable Script API dependencies <code>@minecraft/server 2.12.0</code> and <code>@minecraft/server-ui 2.4.0</code>.</p>
-      <h3 id="bedrock-setup">First-time setup</h3>
-      <p>Join with operator permissions, assign the owner tag to the account responsible for configuration, then open the setup wizard:</p>
-      <pre><code>/tag @s add be_owner
-/be:setup</code></pre>
-      <p>Keep the owner tag limited to trusted administrators.</p>
-      <h3>Server profiles</h3>
-      <div class="cards">
-        <section class="card"><h3>SMP</h3><p>Survival multiplayer preset. Setup asks whether optional money and economy features should be enabled.</p></section>
-        <section class="card"><h3>PvP</h3><p>PvP-oriented preset. Economy and shop systems are disabled by default.</p></section>
-        <section class="card"><h3>Hardcore</h3><p>Minimal preset. Homes, TPA, economy, shops, and other convenience systems are disabled by default.</p></section>
-        <section class="card"><h3>Custom</h3><p>Choose available systems individually.</p></section>
-      </div>
-      <h3 id="bedrock-commands">Commands listed by in-game help</h3>
-      <h3>Navigation</h3>
-      <pre><code>/be:spawn
-/be:back
-/be:rtp
-/be:sethome &lt;name&gt;
-/be:home &lt;name&gt;
-/be:delhome &lt;name&gt;
-/be:listhome
-/be:warp &lt;name&gt;
-/be:listwarp
-/be:tpa &lt;player&gt;
-/be:tpahere &lt;player&gt;
-/be:tpaccept
-/be:tpacancel
-/be:tpasetting</code></pre>
-      <h3>Economy</h3>
-      <pre><code>/be:money
-/be:pay &lt;player&gt; &lt;amount&gt;
-/be:topmoney
-/be:withdraw &lt;amount&gt;
-/be:shop
-/be:sell
-/be:auctionhouse</code></pre>
-      <h3>Social and information</h3>
-      <pre><code>/be:msg &lt;player&gt;
-/be:r
-/be:report &lt;player&gt;
-/be:calculate
-/be:tps
-/be:playerlist
-/be:serverinfo
-/be:credit
-/be:menu</code></pre>
-      <h3>Administration</h3>
-      <pre><code>/be:kick &lt;player&gt;
-/be:ban &lt;player&gt;
-/be:tempban &lt;player&gt; &lt;duration&gt;
-/be:unban &lt;player&gt;
-/be:mute &lt;player&gt;
-/be:unmute &lt;player&gt;
-/be:broadcast
-/be:economy give|take|set|reset &lt;player&gt; &lt;amount&gt;
-/be:inventorysee &lt;player&gt;
-/be:tpplayer &lt;player&gt;
-/be:adminpanel
-/be:resetdata &lt;player&gt;
-/be:serversetting
-/be:serverlog
-/be:shopsetting
-/be:sellsetting
-/be:createwarp &lt;name&gt;
-/be:setup
-/be:setwarp &lt;name&gt;
-/be:delwarp &lt;name&gt;
-/be:gamemodes
-/be:debug
-/be:apidebug</code></pre>
-      <p class="note">The package filename says 1.1.1, while the Behavior Pack manifest declares version 1.1.0. Use the manifest inside the exact package you install as the source of truth. The in-game help list is reproduced from the uploaded add-on's help content.</p>
-
-      <h2 id="troubleshooting">Troubleshooting</h2>
-      <ul>
-        <li>For Paper plugins, confirm the JAR is in the server's <code>plugins</code> directory and inspect startup logs for load errors.</li>
-        <li>For Bedrock, confirm both required packs are imported and enabled in the world settings.</li>
-        <li>For Bedrock forms or commands that fail, inspect the Minecraft Content Log and verify the installed manifest dependencies.</li>
-        <li>Check command spelling, namespace, permissions, and the documented platform before reporting a command issue.</li>
-        <li>Include the game/server version, exact plugin or add-on filename, and relevant log output when reporting a problem.</li>
-      </ul>
-
-      <h2 id="credit">Usage and credit</h2>
-      <p>Credit and reuse terms are project-specific. Follow the license and attribution notices included with each project. Do not assume that a reuse permission stated for one project applies to the others.</p>
-      <p>For BlemmEssentials Bedrock, the uploaded project documentation states that its code may be used, modified, and redistributed when credit is given to the original creator, <strong>Blemm</strong>, and the repository is credited where practical. The Java bundle metadata identifies its Fabric license as All-Rights-Reserved; check the relevant platform's license before reusing Java code.</p>
-    </main>
-  </div>
-  <footer>Blemm-Wiki · Documentation for projects by Blemm</footer>
-</body>
-</html>
+  </style></head><body><header class="top"><div class="top-inner"><div class="brand"><a href="index.html" style="color:inherit">Blemm<span>-Wiki</span></a></div><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="ez-gaps.html">EZ Gaps</a><a href="teams.html">Teams</a><a href="blemmessentials-java.html">Java</a><a href="blemmessentials-bedrock.html">Bedrock</a><a href="https://github.com/WebsiteDevelopmentStudios/Blemm-Wiki">GitHub</a></nav></div></header><div class="wrap"><aside><strong>Wiki navigation</strong><a href="#about">What this wiki is</a><a href="#projects">Project pages</a><a href="#accuracy">Documentation notes</a><a href="https://github.com/WebsiteDevelopmentStudios/Blemm-Wiki">GitHub repository</a></aside><main>
+<section class="hero" id="about"><div class="eyebrow">The documentation hub</div><h1>Welcome to Blemm-Wiki</h1>
+<p class="muted">A central place to understand, install, configure, and use projects made by Blemm.</p>
+<p>Blemm-Wiki exists to make the projects easier to use. Minecraft plugins, Java server tools, and Bedrock add-ons can have different installation steps, commands, permissions, settings, and platform requirements. Keeping that information scattered across files, release pages, and server chats makes it harder to find the right answer.</p>
+<p>This wiki brings those details together in one organized home. Each project has its own page with a plain-language description, supported platforms, setup instructions, and the command list that belongs to that project. The goal is to help server owners and players understand what a project does before installing it, get it running correctly, and troubleshoot it without having to guess.</p>
+<p>I made this wiki so the documentation can grow alongside the projects. When a project changes, its page can be updated without mixing its instructions with another add-on or plugin. The wiki is also a reference for anyone who wants to learn what is included in a release.</p>
+</section>
+<h2 id="projects">Project pages</h2><div class="cards">
+<section class="card"><h3><a href="ez-gaps.html">EZ Gaps</a></h3><p>A small Paper plugin that changes the golden apple crafting recipe to a cheaper four-gold-ingot recipe.</p><p><a href="ez-gaps.html">Open EZ Gaps documentation →</a></p></section>
+<section class="card"><h3><a href="teams.html">Teams Plugin</a></h3><p>A Paper team system covering team creation, invitations, membership, settings, team chat, colors, and administration.</p><p><a href="teams.html">Open Teams documentation →</a></p></section>
+<section class="card"><h3><a href="blemmessentials-java.html">BlemmEssentials Java</a></h3><p>Server-side essentials for Paper, Fabric, Forge, and NeoForge, including economy, teleportation, homes, warps, ranks, and more.</p><p><a href="blemmessentials-java.html">Open Java documentation →</a></p></section>
+<section class="card"><h3><a href="blemmessentials-bedrock.html">BlemmEssentials Bedrock</a></h3><p>A configurable Bedrock server add-on with navigation, economy, social, information, and administrator tools.</p><p><a href="blemmessentials-bedrock.html">Open Bedrock documentation →</a></p></section></div>
+<h2 id="accuracy">About these docs</h2><p>Documentation is written from the project files and release artifacts available for each documented version. If a filename and the version inside a plugin or pack do not match, the relevant page calls that out. Commands or features that are not confirmed by the files are not presented as guaranteed functionality.</p>
+<p class="note">Always check that you are reading the page for the same project and version you have installed. Commands, APIs, and platform support can change between releases.</p>
+</main></div><footer>Blemm-Wiki · Documentation for projects by Blemm</footer></body></html>
