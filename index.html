@@ -1,28 +1,28 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Blemm-Wiki is the central documentation hub for Blemm's Minecraft projects, with descriptions, setup guides, and command lists."><title>Blemm-Wiki</title>  <style>
-    :root{color-scheme:dark;--bg:#101114;--panel:#181a20;--panel2:#20232b;--text:#f1f2f5;--muted:#a7adba;--line:#303541;--accent:#d8b45a;--link:#e6c875;--code:#0c0d10}
+    :root{color-scheme:dark;--bg:#111214;--panel:#1a1c20;--panel2:#22252a;--text:#eeeeef;--muted:#b0b2b7;--line:#34373d;--accent:#c4c6ca;--link:#d6d7da;--code:#101114}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
     a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
     .top{border-bottom:1px solid var(--line);background:#14161b}
     .top-inner{max-width:1120px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-    .brand{font-weight:750;letter-spacing:.2px}.brand span{color:var(--accent)}
+    .brand{font-family:'Segoe Script','Brush Script MT',cursive;font-weight:600;letter-spacing:0}.brand span{color:var(--accent)}
     .top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem}
     .wrap{max-width:1120px;margin:0 auto;padding:42px 24px 80px;display:grid;grid-template-columns:245px minmax(0,1fr);gap:34px}
     aside{align-self:start;position:sticky;top:24px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
     aside strong{display:block;margin-bottom:10px}
     aside a{display:block;padding:6px 0;color:var(--muted);font-size:.94rem}
     main{min-width:0}
-    .hero{padding:34px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#22252d,#17191f)}
+    .hero{padding:34px;border:1px solid var(--line);border-radius:16px;background:#1b1d21}
     .eyebrow{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:1.8px;font-weight:700}
-    h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:10px 0 14px}
-    h2{font-size:1.55rem;margin:42px 0 12px;padding-bottom:9px;border-bottom:1px solid var(--line)}
-    h3{font-size:1.08rem;margin:22px 0 8px}
+    h1{font-family:'Segoe Script','Brush Script MT',cursive;font-size:clamp(2.2rem,5vw,3.5rem);font-weight:600;line-height:1.12;margin:10px 0 14px}
+    h2{font-family:'Segoe Script','Brush Script MT',cursive;font-size:1.7rem;font-weight:600;margin:42px 0 12px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+    h3{font-family:'Segoe Script','Brush Script MT',cursive;font-size:1.2rem;font-weight:600;margin:22px 0 8px}
     p,li{color:#d2d5dc} .muted{color:var(--muted)}
     .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
     .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
-    .card h3{margin-top:0;color:var(--accent)}
+    .card h3{margin-top:0;color:var(--text)}
     code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
     code{background:var(--code);border:1px solid var(--line);border-radius:5px;padding:2px 6px;color:#f0d58e}
     pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;color:#f0d58e}
